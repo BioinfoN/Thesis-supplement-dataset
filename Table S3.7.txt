@@ -1,0 +1,37 @@
+Table S3.7 Keystone taxa based on top 10% degree and betweenness centrality and their niche groups based on Levins' niche breadth	...2	...3	...4	...5	...6	...7	...8	...9
+Taxa	Kingdom	Module	Degree	Betweenness	Role	RFIf	Feeding Regimen	Levins' Niche Breadth
+NY20	Fungi	1	16	313	Peripheral	H	DL	Specialist
+Pseudobutyrivibrio	Bacteria	1	16	411	Connector	H	DL	Generalist
+Bacteroidale UCG-001	Bacteria	3	15	395	Connector	H	DL	Specialist
+Treponema	Bacteria	4	16	449	Connector	H	DL	Specialist
+Anaerovorax	Bacteria	5	19	373	Connector	H	DL	Generalist
+NK4A214 group	Bacteria	5	17	269	Connector	H	DL	Generalist
+Prevotellaceae UCG-003	Bacteria	6	15	284	Connector	H	DL	Generalist
+Prevotella	Bacteria	2	23	243	Connector	H	PP	Specialist
+Prevotellaceae YAB2003 group	Bacteria	2	24	265	Peripheral	H	PP	Specialist
+Christensenellaceae R-7 group	Bacteria	3	26	262	Peripheral	H	PP	Generalist
+Syntrophococcus	Bacteria	3	26	274	Peripheral	H	PP	Neutralist
+p-1088-a5 gut group	Bacteria	3	24	308	Connector	H	PP	Neutralist
+Blautia	Bacteria	3	27	291	Connector	H	PP	Generalist
+Eremoplastron	Protozoa	1	20	404	Connector	H	SNR	Specialist
+Ruminiclostridium	Bacteria	2	38	755	Connector	H	SNR	Generalist
+Eubacterium nodatum group	Bacteria	2	30	340	Connector	H	SNR	Neutralist
+Christensenellaceae R-7 group	Bacteria	5	21	267.5	Connector	H	SNR	Generalist
+Family XIII UCG-001	Bacteria	6	22	301	Connector	H	SNR	Generalist
+NK4A214 group	Bacteria	6	21	259	Connector	H	SNR	Generalist
+Prevotella	Bacteria	5	23	449	Connector	H	FNR	Specialist
+Prevotellaceae UCG-003	Bacteria	5	22	319	Connector	H	FNR	Generalist
+NY03	Fungi	5	19	286	Peripheral	H	FNR	Generalist
+Dasytricha	Protozoa	6	21	398.5	Connector	H	FNR	Specialist
+Saccharomonospora	Bacteria	3	23	247.5	Connector	L	DL	Neutralist
+Prevotellaceae UCG-001	Bacteria	1	23	406.5	Connector	L	DL	Generalist
+F082	Bacteria	8	18	282	Connector	L	PP	Neutralist
+Muribaculaceae	Bacteria	7	16	380.5	Connector	L	PP	Neutralist
+Lachnospiraceae uncultured1	Bacteria	8	14	274	Peripheral	L	PP	Generalist
+NY52	Fungi	2	17	339	Connector	L	PP	Specialist
+Isotricha	Protozoa	6	16	441	Connector	L	SNR	Neutralist
+Ophryoscolex	Protozoa	6	15	324	Peripheral	L	SNR	Neutralist
+p-1088-a5 gut group	Bacteria	5	12	310	Peripheral	L	SNR	Neutralist
+Flexilinea	Bacteria	8	11	296	Peripheral	L	SNR	Generalist
+Prevotella	Bacteria	3	35	293	Connector	L	FNR	Specialist
+NY03	Fungi	3	29	260	Connector	L	FNR	Generalist
